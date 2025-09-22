@@ -36,3 +36,121 @@
     transform: rotate(360deg);
   }
 }
+/* 🌙 General Page Styling */
+body {
+  background: #f4f6f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌟 Navbar Custom Styling */
+.navbar {
+  background: linear-gradient(135deg, #0d6efd, #003566);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f8f9fa !important;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ffd60a !important;
+}
+
+.nav-link {
+  color: #e9ecef !important;
+  font-weight: 500;
+  margin-right: 10px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffd60a !important;
+}
+
+.navbar .form-control {
+  border-radius: 20px;
+  padding: 0.4rem 1rem;
+  border: 1px solid #ced4da;
+}
+
+.navbar .btn {
+  border-radius: 20px;
+  padding: 0.4rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn:hover {
+  background: #ffd60a;
+  border-color: #ffd60a;
+  color: #000;
+}
+
+/* ✍️ Textform Styling */
+.container {
+  margin-top: 30px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+textarea.form-control {
+  border-radius: 12px;
+  border: 1px solid #ced4da;
+  padding: 15px;
+  resize: none;
+  transition: border-color 0.3s ease;
+}
+
+textarea.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+/* 🖱️ Button Styling */
+.btn-primary {
+  background: #0d6efd;
+  border: none;
+  border-radius: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #003566;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* 📊 Summary Section */
+.container.my-3 {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.08);
+}
+
+.container.my-3 h2 {
+  font-weight: bold;
+  color: #003566;
+}
+
+.container.my-3 p {
+  font-size: 1rem;
+  color: #495057;
+}
+.bg-brown {
+  background-color: brown !important;
+}
+.bg-blue {
+  background-color: blue !important;
+}
